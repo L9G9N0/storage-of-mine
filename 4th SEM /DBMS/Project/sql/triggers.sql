@@ -1,0 +1,21 @@
+DELIMITER $$
+
+CREATE TRIGGER check_credit_limit
+BEFORE INSERT ON Orders
+FOR EACH ROW
+BEGIN
+
+DECLARE debt DECIMAL(10,2);
+
+SELECT Curr_Debt INTO debt
+FROM Retailer
+WHERE Retailer_ID = NEW.Retailer_ID;
+
+IF debt + NEW.Total_Amount > 30000 THEN
+SIGNAL SQLSTATE '45000'
+SET MESSAGE_TEXT='Credit limit exceeded';
+END IF;
+
+END$$
+
+DELIMITER ;

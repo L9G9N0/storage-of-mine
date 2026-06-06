@@ -1,0 +1,28 @@
+Operating Systems are the backbone of modern computing.  
+They provide abstractions like processes, threads, files, and memory management.  
+
+But why do we need scheduling algorithms?  
+Because without them, multiple processes would starve each other for CPU time.  
+
+Consider virtual memory: it gives the illusion of a very large address space.  
+But why is paging more practical than segmentation in modern systems?  
+Because paging avoids external fragmentation.  
+
+Filesystems organize data efficiently.  
+But why do we need journaling in filesystems like ext4?  
+To recover quickly after crashes and ensure consistency.  
+
+Concurrency is tricky: race conditions, deadlocks, starvation.  
+Why do deadlocks occur?  
+Because processes compete for resources with circular wait.  
+
+Security is another pillar.  
+But why must the OS enforce privilege separation?  
+Because untrusted processes cannot be allowed to access kernel space directly.  
+
+Finally, consider device drivers.  
+Why are they often called the Achilles heel of the OS?  
+Because bugs in drivers can compromise stability and security.  
+
+In conclusion, Operating Systems answer not just how things work,  
+but more importantly, why these design choices matter.

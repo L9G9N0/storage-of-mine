@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mystery Lab</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-dark: #2D014D;
+  --pink: #FF4EC8;
+  --blue: #4EC8FF;
+  --cyan: #00FFE3;
+  --white: #fff;
+}
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background: linear-gradient(135deg, var(--bg-dark), #3A0166);
+  color: var(--white);
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+}
+header .logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  color: var(--pink);
+}
+header nav a {
+  color: var(--white);
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+header .user-icon {
+  width: 30px;
+  height: 30px;
+  background: var(--blue);
+  border-radius: 50%;
+}
+section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+h1, h2 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--pink);
+}
+button {
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: var(--cyan);
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 1rem;
+  width: 250px;
+  text-align: center;
+}
+.card img {
+  width: 60px;
+  margin-bottom: 1rem;
+}
+.faq {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+.faq h4 {
+  color: var(--cyan);
+}
+footer {
+  padding: 2rem;
+  background: rgba(0,0,0,0.3);
+  text-align: center;
+  font-size: 0.9rem;
+}
+.social-icons a {
+  margin: 0 0.5rem;
+  color: var(--cyan);
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+@media(max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🔬 Mystery Lab</div>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#services">Experiments Zone</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="user-icon"></div>
+</header>
+
+<section id="hero">
+  <h1>Play & Learn With Science!</h1>
+  <p>Fun, hands-on science and learning experiences for kids, families, and schools.</p>
+  <button>Connect Here</button>
+</section>
+
+<section id="services">
+  <h2>Science Meets Fun! Explore Our Services:</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://img.icons8.com/emoji/48/partying-face.png"/>
+      <h3>Birthday Parties</h3>
+      <p>Unforgettable, science-themed parties full of experiments and laughter!</p>
+      <button>Find Out More</button>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/emoji/48/ferris-wheel.png"/>
+      <h3>Carnivals</h3>
+      <p>Bring Mystery Lab to your school fair or community event!</p>
+      <button>Find Out More</button>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/emoji/48/graduation-cap.png"/>
+      <h3>School Events</h3>
+      <p>Engaging, educational science activities for students.</p>
+      <button>Find Out More</button>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <h2>Choose Your Plan</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Basic</h3>
+      <p>Perfect for individual explorers. Start experimenting today!</p>
+    </div>
+    <div class="card">
+      <h3>Premium</h3>
+      <p>Exclusive experiments and kits for curious minds!</p>
+    </div>
+    <div class="card">
+      <h3>Group</h3>
+      <p>Best for schools, clubs, and big families.</p>
+    </div>
+  </div>
+  <br><button>Compare Plans</button>
+</section>
+
+<section id="kits">
+  <h2>Take the Mystery Home!</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Starter Kit</h3>
+      <p>₹999 – Essentials for young scientists.</p>
+    </div>
+    <div class="card">
+      <h3>Family Kit</h3>
+      <p>₹1,999 – Fun for the whole family.</p>
+    </div>
+    <div class="card">
+      <h3>Corporate Kit</h3>
+      <p>₹4,999 – Team-building with science!</p>
+    </div>
+  </div>
+</section>
+
+<section id="feedback">
+  <h2>What Our Customers Say</h2>
+  <div class="cards">
+    <div class="card">
+      <p>“The Birthday Party was a blast! Kids loved the hands-on experiments.”</p>
+      <p>– Priya Sharma</p>
+    </div>
+    <div class="card">
+      <p>“Our corporate carnival booth was a hit thanks to Mystery Lab.”</p>
+      <p>– Rohan Mehta</p>
+    </div>
+  </div>
+</section>
+
+<section id="faqs">
+  <h2>Have Questions? We’ve Got Answers!</h2>
+  <div class="faq">
+    <h4>What age group is Mystery Lab for?</h4>
+    <p>We design activities for kids 5–15, and also offer programs for families & adults.</p>
+    <h4>Do you come to our location?</h4>
+    <p>Yes! We bring everything to you—your home, school, or event venue.</p>
+    <h4>Can we customize our event?</h4>
+    <p>Absolutely. Let’s talk about what you need!</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Our Mission: To Spark Curiosity</h2>
+  <p>We believe science is magical—and it should feel that way. Our hands-on experiences inspire kids and adults to explore, experiment, and discover the world in a fun, memorable way.</p>
+  <button>See Our Products</button>
+  <button>Get In Touch</button>
+</section>
+
+<section id="contact">
+  <h2>Ready to Explore With Us?</h2>
+  <p>Contact us today to book your experience or learn more!</p>
+  <p>Email: hello@mysterylab.com | Phone: +91-9876543210</p>
+  <div class="social-icons">
+    <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">X</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Mystery Lab. All rights reserved.
+</footer>
+
+</body>
+</html>
